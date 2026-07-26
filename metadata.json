@@ -1,0 +1,6 @@
+{
+  "name": "CivicSense AI",
+  "description": "Citizen-facing AI-powered government policy, eligibility, and document verification platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
