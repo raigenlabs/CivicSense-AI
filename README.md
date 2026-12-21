@@ -258,8 +258,6 @@ GEMINI_API_KEY=your_gemini_api_key
 # Optional: custom JWT signing secret for the local authentication flow
 JWT_SECRET=replace_with_a_long_random_secret
 
-# Optional: Express port (the current server implementation defaults to 3000)
-PORT=3000
 ```
 
 Firebase Admin initialization currently reads the project ID from the repository's `firebase-applet-config.json`. Configure that file for your Firebase project when enabling Firebase authentication. Do not commit private service-account credentials or secrets.
@@ -304,7 +302,6 @@ CivicSense-AI/
 │   └── services/
 │       ├── ai/              # Coordinator and specialized AI agents
 │       ├── blockchain/      # Polygon network and contract interface
-│       ├── ai/              # Policy, eligibility, translation and verification agents
 │       ├── analytics.service.ts
 │       ├── auth.service.ts
 │       ├── blockchain.service.ts
